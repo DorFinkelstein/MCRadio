@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="mcradio"
+version="1.0.0"
+displayName="MCRadio"
+authors="DorFinkelstein"
+description='''A music control GUI for Minecraft. Play, mute, and add custom music tracks.'''
+# Client-only: server does not need this mod installed
+displayTest="NONE"
+
+[[dependencies.mcradio]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.mcradio]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="CLIENT"

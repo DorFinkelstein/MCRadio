@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Implementation-Title: MCRadio
+Implementation-Version: 1.0.0
+Specification-Vendor: DorFinkelstein
+Specification-Title: mcradio
+Implementation-Timestamp: 2026-06-24T11:51:44+0300
+Specification-Version: 1
+Implementation-Vendor: DorFinkelstein
+
